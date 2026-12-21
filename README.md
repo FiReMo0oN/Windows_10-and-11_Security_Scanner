@@ -1,6 +1,6 @@
 ## 🌍 English Documentation
 
-A comprehensive, safe (**read-only by default**) security and compromise audit scanner for **Windows 11**, built purely with Python's standard library (zero external dependencies required).
+A comprehensive, safe (**read-only by default**) security and compromise audit scanner for **Windows 10 & 11**, built purely with Python's standard library (zero external dependencies required).
 
 > **Important Note:**
 > This script is a preliminary triage tool for detecting Indicators of Compromise (IoCs) and suspicious behaviors. It does not replace dedicated antivirus solutions such as **Microsoft Defender Offline Scan**.
@@ -17,7 +17,7 @@ A comprehensive, safe (**read-only by default**) security and compromise audit s
 * **Suspicious Files & Browser Extensions:** Flags double extensions, Right-to-Left Override (RLO) filename spoofing, risky `.lnk` shortcuts, and over-privileged browser extensions.
 * **Interactive Offline Reports:** Generates a self-contained **HTML** report (with severity filters and manual VirusTotal SHA-256 lookup links) plus a structured **JSON** report.
 
-### 🚀 Usage on Windows 11
+### 🚀 Usage on Windows 10 & 11
 
 1. Open **PowerShell** or **Windows Terminal** as **Administrator** (`Run as administrator`) for full visibility into **Defender** exclusions, Security Event Logs, **WMI**, and Scheduled Tasks.
 2. Run the scan and open the interactive **HTML** report:
@@ -47,11 +47,11 @@ python "win11_security_scanner.py" --defender-scan quick --open-report
 
 ---
 
-# 🛡️ فاحص أمان واختراق ويندوز 11 | Windows 11 Security & Compromise Scanner
+# 🛡️ فاحص أمان واختراق ويندوز 10 & 11 | Windows 10 & 11 Security & Compromise Scanner
 
 <div dir="rtl">
 
-سكربت فحص أمني شامل وآمن (**للقراءة فقط بشكل افتراضي**) لأجهزة **Windows 11**، مصمم بلغة Python باستخدام المكتبة القياسية فقط (بدون الحاجة لتثبيت أي حزم خارجية).
+سكربت فحص أمني شامل وآمن (**للقراءة فقط بشكل افتراضي**) لأجهزة **Windows 10 & 11**، مصمم بلغة Python باستخدام المكتبة القياسية فقط (بدون الحاجة لتثبيت أي حزم خارجية).
 
 > **ملاحظة مهمة:**
 > هذا السكربت أداة مساعدة للفحص المبدئي واكتشاف مؤشرات الاختراق والسلوكيات المشبوهة، لكنه لا يُغني عن برامج مكافحة الفيروسات المتخصصة مثل **Microsoft Defender Offline Scan**.
