@@ -1,0 +1,21 @@
+# Local security scan reports (contain sensitive device/system details)
+security_reports/
+win11_security_report_*.html
+win11_security_report_*.json
+
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments and IDE settings
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Windows OS metadata files
+Thumbs.db
+Desktop.ini
