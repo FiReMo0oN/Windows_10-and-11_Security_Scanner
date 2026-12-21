@@ -40,15 +40,15 @@ cd Windows_10-and-11_Security_Scanner
 2. Run the scan and open the interactive **HTML** report:
 
 ```powershell
-python Windows_10_11_Security_Scanner.py --open-report
+python Windows_10_11_Security_Scanner.py --open-report --lang en
 ```
-*(Or specify the full path to the script, e.g., `python "C:\Path\To\Windows_10_11_Security_Scanner.py" --open-report`)*
+*(Or specify the full path to the script, e.g., `python "C:\Path\To\Windows_10_11_Security_Scanner.py" --open-report --lang en`)*
 
 3. **Additional Useful Options:**
 
 * **Run a Microsoft Defender Quick or Full scan after generating the report:**
 ```powershell
-python Windows_10_11_Security_Scanner.py --defender-scan quick --open-report
+python Windows_10_11_Security_Scanner.py --defender-scan quick --open-report --lang en
 ```
 *(Replace `quick` with `full` for a full system scan).*
 
