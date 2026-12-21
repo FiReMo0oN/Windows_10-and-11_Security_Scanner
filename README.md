@@ -23,16 +23,16 @@ A comprehensive, safe (**read-only by default**) security and compromise audit s
 2. Run the scan and open the interactive **HTML** report:
 
 ```powershell
-python "win11_security_scanner.py" --open-report
+python "Windows10&11_Security_Scanner.py" --open-report
 ```
-*(Or specify the full path to the script, e.g., `python "C:\Path\To\win11_security_scanner.py" --open-report`)*
+*(Or specify the full path to the script, e.g., `python "C:\Path\To\Windows10&11_Security_Scanner.py" --open-report`)*
 
 3. **Additional Useful Options:**
 
 * **Run a Microsoft Defender Quick or Full scan after generating the report:**
 
 ```powershell
-python "win11_security_scanner.py" --defender-scan quick --open-report
+python "Windows10&11_Security_Scanner.py" --defender-scan quick --open-report
 ```
 *(Replace `quick` with `full` for a full system scan).*
 
@@ -78,16 +78,16 @@ python "win11_security_scanner.py" --defender-scan quick --open-report
 2. نفّذ الفحص وافتح تقرير **HTML** التفاعلي:
 
 ```powershell
-python "win11_security_scanner.py" --open-report
+python "Windows10&11_Security_Scanner.py" --open-report
 ```
-*(إذا لم تكن داخل مجلد السكربت، اكتب المسار الكامل للملف مثل: `python "C:\Path\To\win11_security_scanner.py" --open-report`)*
+*(إذا لم تكن داخل مجلد السكربت، اكتب المسار الكامل للملف مثل: `python "C:\Path\To\Windows10&11_Security_Scanner.py" --open-report`)*
 
 3. **خيارات مفيدة إضافية:**
 
 * **تشغيل فحص Microsoft Defender السريع أو الكامل بعد التقرير:**
 
 ```powershell
-python "win11_security_scanner.py" --defender-scan quick --open-report
+python "Windows10&11_Security_Scanner.py" --defender-scan quick --open-report
 ```
 *(استبدل `quick` بـ `full` للفحص الكامل).*
 
