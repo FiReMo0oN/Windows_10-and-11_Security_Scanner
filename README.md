@@ -53,7 +53,7 @@ python Windows_10_11_Security_Scanner.py --defender-scan quick --open-report --l
 *(Replace `quick` with `full` for a full system scan).*
 
 * **Scan an additional directory:** `--scan-dir "D:\Downloads"`
-* **Generate the report in English:** `--lang en` *(default is Arabic `ar`)*
+* **Generate the report in English:** `--lang en` *(without is Arabic `ar`)*
 * **Extend Event Log lookback period (1–90 days):** `--days 30`
 * **Specify custom report output directory:** `--output-dir "C:\Reports"` *(default: `security_reports` folder next to the script).*
 
